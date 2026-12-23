@@ -3,10 +3,12 @@
 Lean 4 formalization of the **unpublished manuscript revised 23 December 2026**
 by Tianyi Bai, Xinxin Chen, Xinyi Li, Runsheng Liu and Yuval Peres.
 
-[Manuscript (PDF)](paper/critical_brw_merged-Dec23.pdf) · [TeX](paper/critical_brw_merged-Dec23.tex) · [Statement](lean/Challenge.lean) · [Proofs](lean/Solution.lean) · [Metadata](lean/formalization.yaml)
+[Current manuscript (PDF)](paper/main.pdf) · [TeX](paper/main.tex) · [Statement](lean/Challenge.lean) · [Proofs](lean/Solution.lean) · [Metadata](lean/formalization.yaml)
 
-**Draft under verification.** The status of this local export is separate from
-any later manuscript revision, author sign-off or Palomar review.
+The current manuscript adds the public repository reference and a clarified
+small-radius proof sentence. Palomar mechanical preflight of commit
+`9e76609df06230282d00845c24cf9aa5c9c8421b` passed; this is not a claim of
+registration or of Palomar editorial approval.
 
 ## What is being proved?
 
