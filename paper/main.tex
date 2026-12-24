@@ -13,7 +13,6 @@
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{proposition}[theorem]{Proposition}
 \newtheorem{lemma}[theorem]{Lemma}
-\newtheorem{remark}[theorem]{Remark}
 \numberwithin{equation}{section}
 \numberwithin{figure}{section}
 % Notation
@@ -283,11 +282,6 @@ The \defn{effective resistance} $\Reff(o,\infty)$ is the infimum of the energies
 Let $d=5$. There is a random unit flow $\theta$ from $0$ to infinity on $H$ with $\E\,\cE(\theta)<\infty$. In particular $\E\Reff^H(0,\infty)<\infty$.
 \end{theorem}
 
-
-\begin{remark}
-All statements of this paper have been formalized in Lean; see
-\url{https://github.com/airwall73/brw-trace-public}.
-\end{remark}
 
 \subsection{The idea of the proof}\label{sec:idea}
 \paragraph{A finite model.}
@@ -1985,6 +1979,10 @@ The results of this paper were obtained through  interaction with
 generative AI.  
 We take full
 responsibility for them  and for the final manuscript.
+
+\section*{Lean formalization}
+All statements of this paper have been formalized in Lean; see
+\url{https://github.com/airwall73/brw-trace-public}.
 
 \paragraph{Funding.}
 Tianyi Bai is supported by National Natural Science Foundation of China (Grant Nos.~12595284, 12595280, and 12501195).
