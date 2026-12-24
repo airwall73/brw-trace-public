@@ -1763,11 +1763,11 @@ does not depend on the entrance. In the notation of \eqref{eq:pairlaw} we have p
 \begin{tikzpicture}[x=1.05cm,y=.8cm,font=\small,mk/.style={circle,fill=orange!85!black,inner sep=0pt,minimum size=4.5pt}]
 \fill[teal!10,rounded corners=8pt] (-.5,-1.35) rectangle (3.05,1.35);
 \node[teal!45!black] at (2.6,1.05) {$A$};
-\coordinate (a) at (0,0); \coordinate (b) at (1.4,.65); \coordinate (c) at (1.4,-.75); \coordinate (e) at (2.6,.1);
+\coordinate (a) at (0,0); \coordinate (b) at (1.4,.65); \coordinate (c) at (1.4,-.75); \coordinate (e) at (2.6,-1.16);
 \coordinate (p) at (4.3,.75); \coordinate (q) at (4.3,-.75); \coordinate (r) at (5.7,0); \coordinate (s) at (7.1,.6); \coordinate (u) at (7.1,-.6);
 \draw[hold] (a)--(b) (r)--(s) (c)--(e);
 \draw[branch] (a)--(c) (p)--(r)--(q) (r)--(u);
-\draw[candidate,line width=1.2pt] (b)--(p) (e)--(p) (e)--(q) (c)--(q);
+\draw[candidate,line width=1.2pt] (b)--(p) (b)--(q) (c)--(p) (c)--(q);
 \draw[branch,densely dotted] (a)--(-.95,0) node[left] {formal, at $0$}; \draw[branch,densely dotted] (u)--(8.0,-.6) node[right] {formal, at $z$};
 \node[mk] at ($(a)!.22!(b)$) {}; \node[mk] at ($(r)!.78!(s)$) {}; \node[mk] at ($(r)!.22!(s)$) {}; \node[mk] at ($(c)!.78!(e)$) {};
 \foreach \n in {a,b,c,e,p,q,r,s,u} \node[core] at (\n) {};
