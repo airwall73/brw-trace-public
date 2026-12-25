@@ -3,12 +3,14 @@
 Lean 4 formalization of the **unpublished manuscript revised 23 December 2026**
 by Tianyi Bai, Xinxin Chen, Xinyi Li, Runsheng Liu and Yuval Peres.
 
-[Current manuscript (PDF)](paper/main.pdf) · [TeX](paper/main.tex) · [Statement](lean/Challenge.lean) · [Proofs](lean/Solution.lean) · [Metadata](lean/formalization.yaml)
+[Current manuscript (PDF)](paper/main.pdf) · [TeX](paper/main.tex) · [Statement](lean/Challenge.lean) · [Proofs](lean/Solution.lean) · [Metadata](lean/formalization.yaml) · [Palomar record](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000225&version=1)
 
 The current manuscript adds the public repository reference and a clarified
-small-radius proof sentence. Palomar mechanical preflight of commit
-`9e76609df06230282d00845c24cf9aa5c9c8421b` passed; this is not a claim of
-registration or of Palomar editorial approval.
+small-radius proof sentence. The formalization is registered with Palomar as
+[`PALOMAR-2026-12-24-000225`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000225&version=1),
+version 1, for the immutable audit snapshot
+`9e76609df06230282d00845c24cf9aa5c9c8421b`. The two comparator targets in that
+snapshot are `BRW.main_merged` and `BRW.flow_merged`.
 
 ## What is being proved?
 
